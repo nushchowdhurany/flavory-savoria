@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-primary: #11100f;
+    --bg-secondary: #1b1715;
+    --bg-card: #211c19;
+    --accent-gold: #c69a55;
+    --accent-gold-light: #e6be7a;
+    --accent-burgundy: #650f26;
+    --text-cream: #f6efe5;
+    --text-secondary: #b9ada1;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #11100f;
+    color: #f6efe5;
+    font-family: var(--font-dm-sans), 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #11100f;
+    color: #f6efe5;
+  }
+}
+
+.font-display {
+  font-family: var(--font-playfair), 'Playfair Display', var(--font-cormorant), 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-serif-editorial {
+  font-family: var(--font-cormorant), 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-script {
+  font-family: var(--font-great-vibes), 'Great Vibes', cursive;
+}
+
+.font-mono-tabular {
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle gold scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #11100f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2f2823;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c69a55;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
